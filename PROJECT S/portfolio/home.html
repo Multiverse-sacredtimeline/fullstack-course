@@ -1,0 +1,563 @@
+<<<<<<< HEAD
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Home</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body id="top">
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+                My<span> Portfolio</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="nav-links">
+                <a class="active" href="home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="eduction.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+
+                <div class="dropdown">
+                    <a href="services.html">Services ▾</a>
+                    <div class="dropdown-content">
+                        <a href="services.html">Web Design</a>
+                        <a href="services.html">Web Development</a>
+                        <a href="services.html">UI Design</a>
+                    </div>
+                </div>
+
+                <a href="contacts.html">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SEARCH -->
+        <section class="search-section">
+
+            <h2>Explore <span>My Portfolio </span></h2>
+            <p>What are you looking for?</p>
+
+            <form class="search-box" action="home.html" method="get">
+
+                <input
+                    type="search"
+                    name="search"
+                    placeholder="Search About, Skills, Projects..."
+                    list="portfolio-options">
+
+                <datalist id="portfolio-options">
+                    <option value="About">
+                    <option value="Education">
+                    <option value="Skills">
+                    <option value="Projects">
+                    <option value="Services">
+                    <option value="Contact">
+                </datalist>
+                 
+
+                <button type="submit">🔍 Search</button>
+           </form>
+           
+
+            
+
+        </section>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Dhiyanesh</span></h1>
+
+                <h2>I'm a <span>Web Developer</span></h2>
+
+                <p class="description">
+                    I am passionate about technology, programming
+                    and creating modern websites. I enjoy learning
+                    new skills and turning creative ideas into
+                    digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="projects.html" class="btn primary">
+                        View My Work
+                    </a>
+
+                    <a href="contacts.html" class="btn secondary">
+                        Contact Me
+                    </a>
+
+                    <!-- Keep your PDF in the same folder as home.html -->
+                    <a href="C:\Users\Shadow\OneDrive\Desktop\FULLSTACK DEVELOPMENT course\ASSETS\PDF\Dhiyanesh_resume.pdf"
+                       target="_blank"
+                       class="resume-small">
+                        📄 Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-circle">
+                    <span>YOUR PHOTO</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- LIKE BUTTON -->
+        <section class="like-section">
+
+            <h2>Enjoying My Portfolio?</h2>
+
+            <p>If you like my work, leave a reaction!</p>
+
+            <input type="checkbox" id="portfolio-like">
+
+            <label for="portfolio-like" class="like-button">
+                <span class="unliked">♡ Like</span>
+                <span class="liked">❤️ Liked!</span>
+            </label>
+
+        </section>
+
+    
+
+        <!-- VISITOR STATISTICS -->
+        <section class="visitor-section">
+
+            <h2>Portfolio Statistics</h2>
+            <p>My portfolio activity overview</p>
+
+            <div class="visitor-grid">
+
+                <div class="visitor-card">
+                    <span>👁️</span>
+                    <h3>--</h3>
+                    <p>Total Visits</p>
+                </div>
+
+                <div class="visitor-card">
+                    <span>❤️</span>
+                    <h3>--</h3>
+                    <p>Likes Received</p>
+                </div>
+
+                <div class="visitor-card">
+                    <span>🚀</span>
+                    <h3>--</h3>
+                    <p>Projects</p>
+                </div>
+
+                <div class="visitor-card">
+                    <span>📅</span>
+                    <h3>2026</h3>
+                    <p>Portfolio Year</p>
+                </div>
+
+            </div>
+
+            <p class="visitor-note">
+                Statistics will appear when analytics is connected.
+            </p>
+
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section class="highlights">
+
+            <div class="highlight-card">
+                <h2>01</h2>
+                <h3>Creative</h3>
+                <p>Enjoy designing new ideas.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h2>02</h2>
+                <h3>Developer</h3>
+                <p>Building websites with code.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h2>03</h2>
+                <h3>Learner</h3>
+                <p>Always exploring technology.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Dhiyanesh | Personal Portfolio</p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a href="#top" class="back-to-top" title="Back to top">
+        ↑
+    </a>
+
+    <!-- SETTINGS BUTTON -->
+    <a href="#settings-panel" class="settings-button" title="Settings">
+        ⚙
+    </a>
+
+    <!-- SETTINGS PANEL -->
+    <div id="settings-panel" class="settings-overlay">
+
+        <div class="settings-box">
+
+            <a href="#" class="settings-close">×</a>
+
+            <h2>⚙ Portfolio Settings</h2>
+            <p>Customize your browsing experience.</p>
+
+            <div class="setting-item">
+                <h3>🎨 Appearance</h3>
+                <p>Choose your preferred colour theme.</p>
+
+                <a href="#top">Purple</a>
+                <a href="#top">Blue</a>
+                <a href="#top">Green</a>
+                <a href="#top">Red</a>
+            </div>
+
+            <div class="setting-item">
+                <h3>🌙 Display Mode</h3>
+                <p>Choose dark or light appearance.</p>
+
+                <a href="#top">Dark Mode</a>
+                <a href="#top">Light Mode</a>
+            </div>
+
+            <div class="setting-item">
+                <h3>📱 Navigation</h3>
+                <a href="home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="eduction.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contacts.html">Contact</a>
+            </div>
+
+            <div class="setting-item">
+                <h3>ℹ️ Information</h3>
+                <p>Personal Portfolio — 2026</p>
+                <p>Designed using HTML and CSS.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Home</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body id="top">
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+                My<span> Portfolio</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="nav-links">
+                <a class="active" href="home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="eduction.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+
+                <div class="dropdown">
+                    <a href="services.html">Services ▾</a>
+                    <div class="dropdown-content">
+                        <a href="services.html">Web Design</a>
+                        <a href="services.html">Web Development</a>
+                        <a href="services.html">UI Design</a>
+                    </div>
+                </div>
+
+                <a href="contacts.html">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SEARCH -->
+        <section class="search-section">
+
+            <h2>Explore <span>My Portfolio </span></h2>
+            <p>What are you looking for?</p>
+
+            <form class="search-box" action="home.html" method="get">
+
+                <input
+                    type="search"
+                    name="search"
+                    placeholder="Search About, Skills, Projects..."
+                    list="portfolio-options">
+
+                <datalist id="portfolio-options">
+                    <option value="About">
+                    <option value="Education">
+                    <option value="Skills">
+                    <option value="Projects">
+                    <option value="Services">
+                    <option value="Contact">
+                </datalist>
+                 
+
+                <button type="submit">🔍 Search</button>
+           </form>
+           
+
+            
+
+        </section>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Dhiyanesh</span></h1>
+
+                <h2>I'm a <span>Web Developer</span></h2>
+
+                <p class="description">
+                    I am passionate about technology, programming
+                    and creating modern websites. I enjoy learning
+                    new skills and turning creative ideas into
+                    digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="projects.html" class="btn primary">
+                        View My Work
+                    </a>
+
+                    <a href="contacts.html" class="btn secondary">
+                        Contact Me
+                    </a>
+
+                    <!-- Keep your PDF in the same folder as home.html -->
+                    <a href="C:\Users\Shadow\OneDrive\Desktop\FULLSTACK DEVELOPMENT course\ASSETS\PDF\Dhiyanesh_resume.pdf"
+                       target="_blank"
+                       class="resume-small">
+                        📄 Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-circle">
+                    <span>YOUR PHOTO</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- LIKE BUTTON -->
+        <section class="like-section">
+
+            <h2>Enjoying My Portfolio?</h2>
+
+            <p>If you like my work, leave a reaction!</p>
+
+            <input type="checkbox" id="portfolio-like">
+
+            <label for="portfolio-like" class="like-button">
+                <span class="unliked">♡ Like</span>
+                <span class="liked">❤️ Liked!</span>
+            </label>
+
+        </section>
+
+    
+
+        <!-- VISITOR STATISTICS -->
+        <section class="visitor-section">
+
+            <h2>Portfolio Statistics</h2>
+            <p>My portfolio activity overview</p>
+
+            <div class="visitor-grid">
+
+                <div class="visitor-card">
+                    <span>👁️</span>
+                    <h3>--</h3>
+                    <p>Total Visits</p>
+                </div>
+
+                <div class="visitor-card">
+                    <span>❤️</span>
+                    <h3>--</h3>
+                    <p>Likes Received</p>
+                </div>
+
+                <div class="visitor-card">
+                    <span>🚀</span>
+                    <h3>--</h3>
+                    <p>Projects</p>
+                </div>
+
+                <div class="visitor-card">
+                    <span>📅</span>
+                    <h3>2026</h3>
+                    <p>Portfolio Year</p>
+                </div>
+
+            </div>
+
+            <p class="visitor-note">
+                Statistics will appear when analytics is connected.
+            </p>
+
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section class="highlights">
+
+            <div class="highlight-card">
+                <h2>01</h2>
+                <h3>Creative</h3>
+                <p>Enjoy designing new ideas.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h2>02</h2>
+                <h3>Developer</h3>
+                <p>Building websites with code.</p>
+            </div>
+
+            <div class="highlight-card">
+                <h2>03</h2>
+                <h3>Learner</h3>
+                <p>Always exploring technology.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Dhiyanesh | Personal Portfolio</p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a href="#top" class="back-to-top" title="Back to top">
+        ↑
+    </a>
+
+    <!-- SETTINGS BUTTON -->
+    <a href="#settings-panel" class="settings-button" title="Settings">
+        ⚙
+    </a>
+
+    <!-- SETTINGS PANEL -->
+    <div id="settings-panel" class="settings-overlay">
+
+        <div class="settings-box">
+
+            <a href="#" class="settings-close">×</a>
+
+            <h2>⚙ Portfolio Settings</h2>
+            <p>Customize your browsing experience.</p>
+
+            <div class="setting-item">
+                <h3>🎨 Appearance</h3>
+                <p>Choose your preferred colour theme.</p>
+
+                <a href="#top">Purple</a>
+                <a href="#top">Blue</a>
+                <a href="#top">Green</a>
+                <a href="#top">Red</a>
+            </div>
+
+            <div class="setting-item">
+                <h3>🌙 Display Mode</h3>
+                <p>Choose dark or light appearance.</p>
+
+                <a href="#top">Dark Mode</a>
+                <a href="#top">Light Mode</a>
+            </div>
+
+            <div class="setting-item">
+                <h3>📱 Navigation</h3>
+                <a href="home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="eduction.html">Education</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contacts.html">Contact</a>
+            </div>
+
+            <div class="setting-item">
+                <h3>ℹ️ Information</h3>
+                <p>Personal Portfolio — 2026</p>
+                <p>Designed using HTML and CSS.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+>>>>>>> 6d3a992 (First commit)
