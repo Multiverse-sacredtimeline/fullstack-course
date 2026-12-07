@@ -1,5 +1,12 @@
 //age calculator
-let birthYear = prompt("Enter your birth year:");
-let currentYear = new Date().getFullYear();
-let age = currentYear - birthYear;
-console.log("Your age is: " + age);
+ const readline = require('readline');
+ const rl = readline.createInterface({
+   input: process.stdin,
+   output: process.stdout
+ });
+ rl.question('Enter your birth year: ', (birthYear) => {
+   const currentYear = new Date().getFullYear();
+   const age = currentYear - parseInt(birthYear);
+   console.log("Your age is: " + age);
+   rl.close();
+ });
